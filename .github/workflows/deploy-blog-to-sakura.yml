@@ -1,5 +1,5 @@
 # ワンバランスのブログを、さくらのサーバー（one-balance.jp）へ自動で送る
-# 送るのは blog/ と sitemap.xml と robots.txt だけ（トップや他のページには触らない）
+# 送るのは blog/ と sitemap.xml と robots.txt と llms.txt だけ（トップや他のページには触らない）
 name: ブログをさくらへ自動アップロード
 
 on:
@@ -9,6 +9,7 @@ on:
       - "blog/**"
       - "sitemap.xml"
       - "robots.txt"
+      - "llms.txt"
       - ".github/workflows/deploy-blog-to-sakura.yml"
   workflow_dispatch:
 
@@ -24,6 +25,7 @@ jobs:
           cp -r blog _deploy/blog
           cp sitemap.xml _deploy/sitemap.xml
           cp robots.txt _deploy/robots.txt
+          cp llms.txt _deploy/llms.txt
 
       - name: さくらへアップロード（FTPS）
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
