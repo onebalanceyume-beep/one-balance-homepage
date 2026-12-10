@@ -192,3 +192,11 @@
     margin: 0 44px;
   }
 }
+
+/* トレーナー4人のイラスト（横1列・重ね） */
+.tr-lineup{display:flex;flex-wrap:nowrap;align-items:flex-end;width:100%;margin:10px 0 0;padding:0;overflow:hidden}
+.tr-lineup img{height:auto;display:block;position:relative;flex:none}
+.tr-lineup img:nth-child(1){width:42%;margin-left:-5.2%;z-index:1}
+.tr-lineup img:nth-child(2){width:50%;margin-left:-28.9%;z-index:2}
+.tr-lineup img:nth-child(3){width:40%;margin-left:-12.3%;z-index:4}
+.tr-lineup img:nth-child(4){width:38%;margin-left:-20.2%;z-index:3}
